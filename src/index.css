@@ -1,0 +1,46 @@
+@import "tailwindcss";
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Glassy card effect */
+.glass-card {
+  background: rgba(0, 0, 0, 0.5); 
+  backdrop-filter: blur(10px); 
+  border: 1px solid #FFD700; 
+  border-radius: 15px;
+  padding: 1rem;
+  box-shadow: 0 8px 32px 0 rgba(255, 215, 0, 0.25); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 40px 0 rgba(255, 215, 0, 0.4);
+}
+
+/* Navbar gold text color */
+.text-gold-400 {
+  color: #FFD700;
+}
+/* Smooth transitions for everything */
+* {
+ 
+  transition: all 0.3s ease-in-out;
+  scroll-behavior: smooth;
+}
+
+/* Optional: smooth hover scaling for images and cards */
+img, .glass-card, button, a {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+.animate-shimmer {
+  animation: shimmer 1.5s infinite;
+}
